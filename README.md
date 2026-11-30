@@ -161,6 +161,9 @@ $ aditya mission-statement
         <li>Multi-semester course catalog with automated capacity-enforced enrollment</li>
         <li>Session attendance registers, exam scheduling, and automated letter grading ($A^+, A, B, C, D, F$)</li>
         <li>Departmental fee schedules, student invoicing (<code>INV-YYYY-XXXX</code>), and bursar audit ledger</li>
+        <li>Digital ID Cards with Code128 barcodes, ISO/IEC 7810 CR80 vector PDFs &amp; HMAC-SHA256 QR verification (<code>/verify/id/{token}</code>)</li>
+        <li>Real-Time Live SSE Notifications feed, telemetry streaming, and pure ASGI chunk streaming</li>
+        <li>Granular Dynamic Institutional RBAC &amp; 27-capability matrix across 8 departmental staff workbenches (<code>/rbac</code>)</li>
         <li>Student &amp; Faculty portals, Library circulation, Hostel allocations, and Corporate Placements</li>
         <li>Transit fleet logistics, Scholarships, Alumni mentorship, Events Hub, Lab Equipment, and Campus Clinic & Infirmary</li>
       </ul>
@@ -168,7 +171,7 @@ $ aditya mission-statement
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
         <img src="https://img.shields.io/badge/SQLite_WAL-003B57?style=flat-square&logo=sqlite&logoColor=white" />
         <img src="https://img.shields.io/badge/Docker-Multi--Stage-2496ED?style=flat-square&logo=docker&logoColor=white" />
-        <img src="https://img.shields.io/badge/283_Tests_Passing-10B981?style=flat-square&logo=checkmarx&logoColor=white" />
+        <img src="https://img.shields.io/badge/344_Tests_Passing-10B981?style=flat-square&logo=checkmarx&logoColor=white" />
       </p>
       <p>
         <a href="https://github.com/AadityaBhuree/Institute-Management-System"><img src="https://img.shields.io/badge/Source_Code-000000?style=flat&logo=github&logoColor=white" /></a>
