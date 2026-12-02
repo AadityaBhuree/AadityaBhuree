@@ -123,7 +123,7 @@ $ aditya mission-statement
         <img src="https://img.shields.io/badge/CustomTkinter-2B2B2B?style=flat-square&logo=python&logoColor=white" />
         <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
         <img src="https://img.shields.io/badge/FPDF2-E11D48?style=flat-square&logo=adobeacrobatreader&logoColor=white" />
-        <img src="https://img.shields.io/badge/176_Tests_Passing-10B981?style=flat-square&logo=checkmarx&logoColor=white" />
+        <img src="https://img.shields.io/badge/180_Tests_Passing-10B981?style=flat-square&logo=checkmarx&logoColor=white" />
       </p>
       <p>
         <a href="https://github.com/AadityaBhuree/WellCare-Hospital-System"><img src="https://img.shields.io/badge/Source_Code-000000?style=flat&logo=github&logoColor=white" /></a>
@@ -145,6 +145,7 @@ $ aditya mission-statement
         <img src="https://img.shields.io/badge/LangGraph-121212?style=flat-square&logo=langchain&logoColor=white" />
         <img src="https://img.shields.io/badge/Gemini_1.5-4285F4?style=flat-square&logo=googlegemini&logoColor=white" />
         <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+        <img src="https://img.shields.io/badge/18_Tests_Passing-10B981?style=flat-square&logo=checkmarx&logoColor=white" />
       </p>
       <p>
         <a href="https://github.com/AadityaBhuree/AI-Task-Manager"><img src="https://img.shields.io/badge/Source_Code-000000?style=flat&logo=github&logoColor=white" /></a>
@@ -204,7 +205,7 @@ $ aditya mission-statement
   <summary><b>🔍 View Additional Engineering Projects</b></summary>
   <br/>
 
-  - 🌍 **[Press Freedom Geopolitical Classifier](https://github.com/AadityaBhuree/Press-freedom-analysis)** — Geopolitical ML forecasting system predicting press freedom risk tiers across 180 nations using 14 exogenous indicators without target leakage (90.2% Stratified CV, 6 unit tests, Docker containerized).
+  - 🌍 **[Press Freedom Geopolitical Classifier](https://github.com/AadityaBhuree/Press-freedom-analysis)** — Geopolitical ML forecasting system predicting press freedom risk tiers across 180 nations using 14 exogenous indicators without target leakage (90.2% Stratified CV, 11 unit tests, Docker containerized).
   - 🔢 **[MNIST Neural Digit Laboratory](https://github.com/AadityaBhuree/Hand-Gesture-recognition-system)** — Microservice running CNN digit inference with interactive HTML5 drawing canvas, dynamic image contrast inversion, and Lanczos preprocessing (10 tests passing, Docker ready).
   - 📚 **[GoodBook Recommender](https://github.com/AadityaBhuree/Goodbook-Recommender)** — Personalized hybrid recommendation engine using user-item collaborative filtering and TF-IDF content similarity vectors.
   - 🔍 **[Vehicle Number Plate OCR](https://github.com/AadityaBhuree/Vehicle-hand-written-no-recognizer)** — Automated license plate localization, contour segmentation, and character recognition using OpenCV morphology and OCR models.
