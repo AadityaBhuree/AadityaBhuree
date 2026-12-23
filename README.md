@@ -78,7 +78,7 @@ $ aditya mission-statement
         <img src="https://img.shields.io/badge/NestJS_10-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
         <img src="https://img.shields.io/badge/Qdrant-DC2626?style=flat-square&logo=qdrant&logoColor=white" />
         <img src="https://img.shields.io/badge/Redis_7-DC382D?style=flat-square&logo=redis&logoColor=white" />
-        <img src="https://img.shields.io/badge/1,074_Tests_Passing-10B981?style=flat-square&logo=checkmarx&logoColor=white" />
+        <img src="https://img.shields.io/badge/1,008_Tests_Passing-10B981?style=flat-square&logo=checkmarx&logoColor=white" />
       </p>
       <p>
         <a href="https://github.com/AadityaBhuree/jeevandata"><img src="https://img.shields.io/badge/Source_Code-000000?style=flat&logo=github&logoColor=white" /></a>
@@ -99,7 +99,7 @@ $ aditya mission-statement
         <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
         <img src="https://img.shields.io/badge/MediaPipe_3D-0EA5E9?style=flat-square&logo=google&logoColor=white" />
         <img src="https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white" />
-        <img src="https://img.shields.io/badge/249_Tests_Passing-10B981?style=flat-square&logo=checkmarx&logoColor=white" />
+        <img src="https://img.shields.io/badge/224_Tests_Passing-10B981?style=flat-square&logo=checkmarx&logoColor=white" />
       </p>
       <p>
         <a href="https://github.com/AadityaBhuree/EmotionSense"><img src="https://img.shields.io/badge/Source_Code-000000?style=flat&logo=github&logoColor=white" /></a>
@@ -123,7 +123,7 @@ $ aditya mission-statement
         <img src="https://img.shields.io/badge/CustomTkinter-2B2B2B?style=flat-square&logo=python&logoColor=white" />
         <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
         <img src="https://img.shields.io/badge/FPDF2-E11D48?style=flat-square&logo=adobeacrobatreader&logoColor=white" />
-        <img src="https://img.shields.io/badge/180_Tests_Passing-10B981?style=flat-square&logo=checkmarx&logoColor=white" />
+        <img src="https://img.shields.io/badge/183_Tests_Passing-10B981?style=flat-square&logo=checkmarx&logoColor=white" />
       </p>
       <p>
         <a href="https://github.com/AadityaBhuree/WellCare-Hospital-System"><img src="https://img.shields.io/badge/Source_Code-000000?style=flat&logo=github&logoColor=white" /></a>
@@ -172,7 +172,7 @@ $ aditya mission-statement
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
         <img src="https://img.shields.io/badge/SQLite_WAL-003B57?style=flat-square&logo=sqlite&logoColor=white" />
         <img src="https://img.shields.io/badge/Docker-Multi--Stage-2496ED?style=flat-square&logo=docker&logoColor=white" />
-        <img src="https://img.shields.io/badge/344_Tests_Passing-10B981?style=flat-square&logo=checkmarx&logoColor=white" />
+        <img src="https://img.shields.io/badge/346_Tests_Passing-10B981?style=flat-square&logo=checkmarx&logoColor=white" />
       </p>
       <p>
         <a href="https://github.com/AadityaBhuree/Institute-Management-System"><img src="https://img.shields.io/badge/Source_Code-000000?style=flat&logo=github&logoColor=white" /></a>
